@@ -9,5 +9,4 @@ Quantitative **Data Scientist** based in Istanbul, working on statistical and ma
 
 **Links**
 - [LinkedIn](https://www.linkedin.com/in/emir-han-ay-466350268/)
-- [Kaggle](https://www.kaggle.com/emirhanay)
 - Email: emirhan2174@gmail.com
