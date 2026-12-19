@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Emir Han Ay
 
-<!--
-**hanemiray/hanemiray** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Quantitative **Data Scientist** based in Istanbul, working on statistical and machine learning pricing models at **Allianz Türkiye**, and pursuing an **M.S. in Big Data & Business Analytics** at **Istanbul Technical University (İTÜ)** (B.S. in Physics, **Boğaziçi University**).
 
-Here are some ideas to get you started:
+**Core Focus**
+- Statistical & Predictive Modeling: GLMs, XGBoost, LightGBM, Retention/Churn & Risk Modeling
+- Data & Engineering Stack: Python (`NumPy`, `Pandas`, `SciPy`, `Scikit-Learn`), SQL (`Oracle SQL`, `SAS PROC SQL`), R, SAS, KNIME, Power BI
+- Current Learning Path: Big Data Databases, NLP & LLM Evaluation / Fine-Tuning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Links**
+- [LinkedIn](https://www.linkedin.com/in/emir-han-ay-466350268/)
+- [Kaggle](https://www.kaggle.com/emirhanay)
+- Email: emirhan2174@gmail.com
