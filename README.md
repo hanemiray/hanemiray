@@ -8,5 +8,5 @@ Quantitative **Data Scientist** based in Istanbul, working on statistical and ma
 - Current Learning Path: Big Data Databases, NLP & LLM Evaluation / Fine-Tuning
 
 **Links**
-- [LinkedIn](https://www.linkedin.com/in/emir-han-ay-466350268/)
+- [https://www.linkedin.com/in/emir-han-ay](https://www.linkedin.com/in/emir-han-ay)
 - Email: emirhan2174@gmail.com
